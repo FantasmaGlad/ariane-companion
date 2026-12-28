@@ -1,7 +1,7 @@
 <h1 align="center">ariane-companion</h1>
 
 <p align="center">
-  An optional server mod that reports the measures of the game to Ariane.
+  An optional server mod for Ariane, in development.
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Contributions open with version 0.0.1 of Ariane: [contributing guide](docs/CONTR
 
 | Repository | Content |
 | :--- | :--- |
-| [ariane](https://github.com/FantasmaGlad/ariane) | The program: service, command, API |
+| [ariane](https://github.com/FantasmaGlad/ariane) | Manager for Minecraft servers, in development |
 | [ariane-packages](https://github.com/FantasmaGlad/ariane-packages) | Package repositories |
 | [ariane-security](https://github.com/FantasmaGlad/ariane-security) | Vulnerability reports and release keys |
 | [ariane-web](https://github.com/FantasmaGlad/ariane-web) | Home page |
