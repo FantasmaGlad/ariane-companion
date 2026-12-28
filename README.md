@@ -22,11 +22,9 @@
 
 No mod can be installed yet. This repository holds the part that knows nothing of the game: it keeps the durations of the last ticks and gives their percentiles.
 
-A server will start and play the same without Ariane. Players will install nothing.
-
 ## Contributing
 
-Read the [contributing guide](docs/CONTRIBUTING.md) and the [code of conduct](docs/CODE_OF_CONDUCT.md) first.
+Contributions open with version 0.0.1 of Ariane: [contributing guide](docs/CONTRIBUTING.md), [code of conduct](docs/CODE_OF_CONDUCT.md).
 
 ## Related
 
